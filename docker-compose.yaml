@@ -1,0 +1,21 @@
+services:
+  app1:
+    build: .
+    ports:
+      - "4001:4000"
+    environment:
+      - APP_NAME=app1
+
+  app2:
+    build: .
+    ports:
+      - "4002:4000"
+    environment:
+      - APP_NAME=app2
+
+  app3:
+    build: .
+    ports:
+      - "4003:4000"
+    environment:
+      - APP_NAME=app3
